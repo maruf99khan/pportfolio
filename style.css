@@ -1,0 +1,486 @@
+* {
+  margin: 0px;
+  border: 0px;
+}
+
+.first {
+  width: 100%;
+  height: 665px;
+  display: flex;
+  background: #fff8f3;
+}
+
+.first-1 img {
+  height: 600px;
+  width: 100px;
+  margin-right: 60px;
+}
+
+.first-1 {
+  position: relative;
+  left: 25px;
+  top: 20px;
+}
+
+.first-2 {
+  margin: 0px 60px;
+  width: 100%;
+  height: 750px;
+}
+
+.navbar {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  height: auto;
+  width: 100%;
+  margin-bottom: 60px;
+}
+
+.mary {
+  color: var(--Dark-01, #181818);
+  font-family: "Open Sans";
+  font-size: 45px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+
+.mary span {
+  color: #fd6e0a;
+  font-family: "Open Sans";
+  font-size: 45px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  text-align: center;
+  align-items: center;
+}
+.details h3 {
+  color: var(--Dark-02, #474747);
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.details button {
+  width: 150px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  background: #fd6e0a;
+}
+
+.text h4 {
+  color: var(--Dark-02, #474747);
+  font-family: "Open Sans";
+  font-size: 45px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 15px;
+}
+
+.text h2 {
+  color: var(--Dark-01, #181818);
+  font-family: "Open Sans";
+  font-size: 85px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 20px;
+}
+
+.text p {
+  color: var(--Dark-03, #757575);
+  font-family: "Open Sans";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 166.667% */
+  width: 50%;
+}
+
+.details button {
+  color: var(--White-Color, #fff);
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.buttons {
+  display: flex;
+  justify-content: start;
+  gap: 30px;
+  margin: 30px 0px;
+}
+.b1 {
+  width: 200px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  background: #fd6e0a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.b2 {
+  width: 160px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  border: 1px solid #fd6e0a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.b1 p {
+  color: var(--White-Color, #fff);
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.b2 p {
+  color: #fd6e0a;
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+
+  height: 100%;
+  width: 100%;
+}
+
+.chobi {
+  position: relative;
+  width: 80%;
+  height: 80%;
+}
+
+.bg-img {
+  position: absolute;
+  right: -60px;
+  bottom: 0;
+  width: 100%;
+  height: 90%;
+  bottom: 100px;
+}
+
+.hardy {
+  position: absolute;
+  right: -60px;
+  bottom: 0;
+  width: 80%;
+  height: 80%;
+  bottom: 100px;
+}
+
+.second {
+  width: 1140px;
+  height: 550px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #fff8f3;
+  margin: auto;
+  margin-top: 150px;
+  margin-bottom: 150px;
+  position: relative;
+}
+
+.inside {
+  position: absolute;
+  width: 827px;
+  height: 50%;
+  border: 1px solid #000;
+  background: #fff;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.info {
+  display: flex;
+  justify-content: space-around;
+}
+
+.info p {
+  color: var(--Dark-03, #757575);
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 150% */
+}
+
+.info p span {
+  color: var(--Dark-02, #474747);
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.inside h5 {
+  color: var(--Dark-01, #181818);
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  align-self: stretch;
+}
+
+.inside p {
+  color: var(--Dark-03, #757575);
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 166.667% */
+  align-self: stretch;
+}
+
+.what-i-do {
+  color: var(--Dark-01, #181818);
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 30px;
+}
+
+.bio {
+  color: var(--Dark-03, #757575);
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 166.667% */
+}
+
+.skills {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 100px;
+}
+.boxes {
+  width: 200px;
+  height: 300px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 6px 50px 0 rgba(0, 0, 0, 0.06);
+  padding: 30px;
+}
+
+.boxes img {
+  margin-bottom: 30px;
+}
+
+.boxes h5 {
+  margin-bottom: 30px;
+  color: var(--Dark-01, #181818);
+  text-align: start;
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.boxes p {
+  color: var(--Dark-03, #757575);
+  font-family: "Open Sans";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 175% */
+}
+
+.resume h3 {
+  color: var(--Dark-01, #181818);
+  text-align: center;
+  font-family: "Open Sans";
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 80px;
+  margin-top: 40px;
+}
+
+.resume {
+  margin: 0px 100px;
+}
+
+.resume-details {
+  display: flex;
+  justify-content: space-around;
+}
+.resume-details h3 {
+  color: var(--Dark-02, #474747);
+  font-family: "Open Sans";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-align: start;
+}
+
+.skill{
+    margin-bottom: 40px;
+    border-top: 2px solid #D1D1D1;
+    padding: 5px;
+}
+.skill h4 {
+  color: var(--Dark-02, #474747);
+  font-family: "Open Sans";
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.skill h5 {
+  color: var(--Dark-03, #757575);
+  font-family: "Open Sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.skill p {
+  color: var(--Dark-03, #757575);
+  font-family: "Open Sans";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 175% */
+  width: 511px;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.download-cv{
+    width: 200px;
+height: 64px;
+flex-shrink: 0;
+border-radius: 5px;
+background: #FD6E0A;
+text-align: center;
+}
+
+
+.download-cv p{ 
+   color: var(--White-Color, #FFF);
+text-align: center;
+font-family: "Open Sans";
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+
+.last{
+    background: #FFF8F3;
+    width: 1600px;
+height: 780px;
+flex-shrink: 0;
+display: flex;
+justify-content: space-between;
+padding: 70px;
+}
+
+.last div h2{
+    color: var(--Dark-01, #181818);
+text-align: start;
+font-family: "Open Sans";
+font-size: 35px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+.last>div p{
+    color: var(--Dark-02, #474747);
+font-family: "Open Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 28px; /* 175% */
+width: 562px;
+}
+
+.last div{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.last>div img{
+    width: 50px;
+    height: 50px;
+}
+
+.logos{
+    height: auto;
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.mes button{
+    width: 461px;
+height: 64px;
+flex-shrink: 0;
+border-radius: 5px;
+background: var(--White-Color, #FFF);
+margin:25px 0px;
+}
+
+.message{
+    width: 150px;
+height: 64px;
+flex-shrink: 0;border-radius: 5px;
+background: #FD6E0A;
+border-radius: 5px;
+background: #FD6E0A;
+}
